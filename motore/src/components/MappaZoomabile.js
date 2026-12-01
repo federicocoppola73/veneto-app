@@ -25,6 +25,12 @@ const LARGHEZZA_NOME = 120; // larghezza massima della scritta (come styles.etic
 const LARGHEZZA_CARATTERE = 6.3; // stima per il carattere 11 grassetto
 const ALTEZZA_RIGA = 14;
 const SPAZIO_TRA_NOMI = 2;
+// Le scritte della mappa (calli, rii) crescono con lo zoom, i nomi dei luoghi no: a zoom alto sembravano minuscoli.
+// Da ZOOM_NOME_INIZIO a ZOOM_NOME_FINE il nome cresce piano fino a (1 + CRESCITA_NOME) volte.
+const ZOOM_NOME_INIZIO = 8;
+const ZOOM_NOME_FINE = 20;
+const CRESCITA_NOME = 0.6;
+const fattoreNome = (s) => 1 + CRESCITA_NOME * Math.min(1, Math.max(0, (s - ZOOM_NOME_INIZIO) / (ZOOM_NOME_FINE - ZOOM_NOME_INIZIO)));
 const ZOOM_RICERCA = 4.5; // ingrandimento usato quando si sceglie un luogo dalla ricerca
 const RAGGIO_TOCCO = 26; // distanza massima (px) tra dito e pallino per aprire il luogo
 const MOVIMENTO_TAP = 10; // sotto questo spostamento (px) un tocco è un "tap", non un trascinamento
@@ -34,10 +40,11 @@ const RAGGIO_DOPPIO = 40; // px: il secondo tocco deve cadere vicino al primo
 
 // Rettangolo occupato sullo schermo dal nome di un punto, con la mappa ingrandita di "s"
 const riquadroNome = (p, s, rapporto) => {
+  const f = fattoreNome(s); // il nome è più grande a zoom alto: più grande anche il riquadro che occupa
   const D = p.numero != null ? DIMENSIONE_NUMERO : DIMENSIONE_MARKER;
-  const lungo = (p.etichetta || '').length * LARGHEZZA_CARATTERE;
-  const w = Math.min(LARGHEZZA_NOME, lungo + 4);
-  const h = (lungo > LARGHEZZA_NOME ? 2 : 1) * ALTEZZA_RIGA + 2;
+  const lungo = (p.etichetta || '').length * LARGHEZZA_CARATTERE * f;
+  const w = Math.min(LARGHEZZA_NOME * f, lungo + 4);
+  const h = (lungo > LARGHEZZA_NOME * f ? 2 : 1) * ALTEZZA_RIGA * f + 2;
   const x = p.x * rapporto * s;
   const y = p.y * rapporto * s + D / 2 + 2;
   return { x1: x - w / 2, x2: x + w / 2, y1: y, y2: y + h };
@@ -455,6 +462,7 @@ function MappaZoomabile(
     [punti, scalaNomi, base, evidenziato]
   );
   // il contenuto è disegnato sFissa volte più grande: lo scale residuo è scala/sFissa (1 a gesto finito)
+  const fNome = fattoreNome(scalaNomi); // quanto è ingrandito il testo dei nomi
   const scalaResiduo = useMemo(() => Animated.divide(scala, sFissa), [scala, sFissa]);
   const scalaInversa = useMemo(() => Animated.divide(sFissa, scala), [scala, sFissa]); // i pallini restano della stessa grandezza
 
@@ -699,11 +707,19 @@ function MappaZoomabile(
                   <View
                     style={[
                       styles.boxEtichetta,
-                      { top: D + 2, left: -(120 - D) / 2 },
+                      { top: D + 2, left: -(LARGHEZZA_NOME * fNome - D) / 2, width: LARGHEZZA_NOME * fNome },
                       scelto && styles.boxEtichettaScelta,
                     ]}
                   >
-                    <Text style={[styles.etichetta, scelto && styles.etichettaScelta]} numberOfLines={2}>
+                    <Text
+                      style={[
+                        styles.etichetta,
+                        scelto && styles.etichettaScelta,
+                        // grandezza vera del testo (non scale): così resta nitido anche ingrandito
+                        { width: LARGHEZZA_NOME * fNome, fontSize: (scelto ? 12 : 11) * fNome, textShadowRadius: 3 * fNome },
+                      ]}
+                      numberOfLines={2}
+                    >
                       {p.etichetta}
                     </Text>
                   </View>
