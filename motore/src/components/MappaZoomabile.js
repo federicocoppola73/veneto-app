@@ -2,12 +2,12 @@ import React, { forwardRef, useEffect, useImperativeHandle, useMemo, useRef, use
 import { Animated, Image, PanResponder, PixelRatio, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 
 const ZOOM_MIN = 1;
-// iOS decodifica ogni <Image> alla dimensione del suo riquadro (in punti x densità dello schermo) e NON tiene
-// conto dello "scale" applicato dopo: con la mappa ingrandita l'immagine appariva sgranata. Per averla nitida
-// l'immagine viene disegnata più grande di FATTORE volte e riportata alla misura giusta con scale 1/FATTORE.
-// Su Android resizeMethod="scale" risolve già il problema, quindi lì il fattore resta 1.
-const FATTORE_BASE = Platform.OS === 'ios' ? 2 : 1; // immagine di base (6000 px): 2 tiene la memoria bassa anche sugli iPhone meno recenti (3 = più nitida ma circa 70 MB)
-const FATTORE_TESSERE = Platform.OS === 'ios' ? 10 : 1; // tessere da 512 px: così si decodificano a piena risoluzione
+// Su iOS lo zoom fatto solo con "scale" sgranava tutto (immagini, pallini, testo): iOS disegna ogni livello
+// alla risoluzione di partenza e poi lo ingrandisce. Per questo, a gesto finito, lo zoom raggiunto viene
+// "fissato" nelle dimensioni reali degli elementi (sFissa) e lo scale torna a 1: tutto si ridisegna nitido.
+// Durante il gesto resta lo scale, che è fluido. Su Android non serve (resizeMethod="scale"), quindi non cambia nulla.
+const FISSA_ZOOM = Platform.OS === 'ios';
+const LARGHEZZA_MAX_BASE = 2400; // px massimi con cui si decodifica l'immagine di base: di più pesa troppo in memoria
 // da quale densità (pixel reali per pixel dell'immagine base) si passa alle tessere dettagliate
 const SOGLIA_TESSERE = Platform.OS === 'ios' ? 0.78 : 1.15;
 const ZOOM_MAX = 40;
@@ -73,23 +73,26 @@ const distanza = (a, b) => Math.hypot(a.pageX - b.pageX, a.pageY - b.pageY);
 const centro = (a, b) => ({ x: (a.pageX + b.pageX) / 2, y: (a.pageY + b.pageY) / 2 });
 const limita = (v, min, max) => Math.min(max, Math.max(min, v));
 
-// Contenitore delle immagini della mappa: con fattore > 1 è grande "fattore" volte e rimpicciolito con scale,
-// restando centrato sullo stesso punto, così iOS decodifica le immagini a risoluzione più alta (vedi FATTORE_BASE).
-function Ingrandita({ fattore, base, children }) {
-  if (fattore === 1) return children;
+// Immagine di base: se lo spazio di disegno è più grande di quanto convenga decodificare (memoria), l'immagine
+// si disegna più piccola e un wrapper la ingrandisce; così non si decodificano mai più di LARGHEZZA_MAX_BASE px.
+function ImmagineBase({ sorgente, baseL }) {
+  const maxPt = LARGHEZZA_MAX_BASE / PixelRatio.get();
+  const k = Math.max(1, baseL.w / maxPt);
+  const w = baseL.w / k;
+  const h = baseL.h / k;
   return (
     <View
       pointerEvents="none"
       style={{
         position: 'absolute',
-        left: (-(fattore - 1) * base.w) / 2,
-        top: (-(fattore - 1) * base.h) / 2,
-        width: base.w * fattore,
-        height: base.h * fattore,
-        transform: [{ scale: 1 / fattore }],
+        left: (baseL.w - w) / 2,
+        top: (baseL.h - h) / 2,
+        width: w,
+        height: h,
+        transform: k > 1 ? [{ scale: k }] : undefined,
       }}
     >
-      {children}
+      <Image source={sorgente} style={{ width: w, height: h }} resizeMode="contain" resizeMethod="scale" />
     </View>
   );
 }
@@ -159,10 +162,14 @@ function MappaZoomabile(
 
   // Copia "da disegnare" della vista, aggiornata solo a gesto finito: serve a scegliere le tessere
   const [vista, setVista] = useState(null);
+  const [sFissa, setSFissa] = useState(1); // zoom già "fissato" nelle dimensioni reali degli elementi (solo iOS)
   const timerVista = useRef(null);
   const aggiornaVista = (ritardo = 120) => {
     clearTimeout(timerVista.current);
-    timerVista.current = setTimeout(() => setVista({ ...stato.current }), ritardo);
+    timerVista.current = setTimeout(() => {
+      setVista({ ...stato.current });
+      if (FISSA_ZOOM) setSFissa((prima) => (Math.abs(stato.current.s / prima - 1) > 0.02 ? stato.current.s : prima));
+    }, ritardo);
   };
   useEffect(() => () => clearTimeout(timerVista.current), []);
 
@@ -172,6 +179,12 @@ function MappaZoomabile(
     const rapporto = Math.min(area.w / larghezzaImmagine, area.h / altezzaImmagine);
     return { w: larghezzaImmagine * rapporto, h: altezzaImmagine * rapporto, rapporto };
   }, [area, larghezzaImmagine, altezzaImmagine]);
+
+  // Stessa mappa con le dimensioni "fissate" allo zoom sFissa: è lo spazio in cui si disegnano gli elementi
+  const baseL = useMemo(
+    () => (base ? { w: base.w * sFissa, h: base.h * sFissa, rapporto: base.rapporto * sFissa } : null),
+    [base, sFissa]
+  );
 
   const applica = (s, x, y, animato = false, durata = 220) => {
     if (!base) return;
@@ -411,16 +424,16 @@ function MappaZoomabile(
   // Segmenti della linea dell'itinerario: ogni tratto è una barretta ruotata.
   // Lo spessore viene "rimpicciolito" come i pallini, così resta uguale a ogni ingrandimento.
   const segmenti = useMemo(() => {
-    if (!percorso || !base) return [];
+    if (!percorso || !baseL) return [];
     const out = [];
     percorso.forEach(({ punti: linea, colore }, i) => {
       for (let j = 1; j < linea.length; j++) {
         const a = linea[j - 1];
         const b = linea[j];
-        const ax = a.x * base.rapporto;
-        const ay = a.y * base.rapporto;
-        const bx = b.x * base.rapporto;
-        const by = b.y * base.rapporto;
+        const ax = a.x * baseL.rapporto;
+        const ay = a.y * baseL.rapporto;
+        const bx = b.x * baseL.rapporto;
+        const by = b.y * baseL.rapporto;
         const lunghezza = Math.hypot(bx - ax, by - ay);
         if (lunghezza < 0.01) continue;
         out.push({
@@ -435,13 +448,15 @@ function MappaZoomabile(
       }
     });
     return out;
-  }, [percorso, base]);
+  }, [percorso, baseL]);
 
   const nomiVisibili = useMemo(
     () => nomiDaMostrare(punti || [], scalaNomi, base?.rapporto, evidenziato),
     [punti, scalaNomi, base, evidenziato]
   );
-  const scalaInversa = Animated.divide(1, scala); // i pallini restano della stessa grandezza
+  // il contenuto è disegnato sFissa volte più grande: lo scale residuo è scala/sFissa (1 a gesto finito)
+  const scalaResiduo = useMemo(() => Animated.divide(scala, sFissa), [scala, sFissa]);
+  const scalaInversa = useMemo(() => Animated.divide(sFissa, scala), [scala, sFissa]); // i pallini restano della stessa grandezza
 
   // Tessere dettagliate visibili: il livello dipende da quanto è ingrandita la mappa
   // (pixel reali dello schermo per ogni pixel dell'immagine base)
@@ -498,41 +513,35 @@ function MappaZoomabile(
       }}
       {...responder.panHandlers}
     >
-      {base && (
+      {base && baseL && (
         <Animated.View
           pointerEvents="none"
           style={{
-            width: base.w,
-            height: base.h,
-            transform: [{ translateX: tx }, { translateY: ty }, { scale: scala }],
+            position: 'absolute',
+            left: (area.w - baseL.w) / 2,
+            top: (area.h - baseL.h) / 2,
+            width: baseL.w,
+            height: baseL.h,
+            transform: [{ translateX: tx }, { translateY: ty }, { scale: scalaResiduo }],
           }}
         >
-          <Ingrandita fattore={FATTORE_BASE} base={base}>
+          <ImmagineBase sorgente={sorgente} baseL={baseL} />
+          {tessereVisibili.map((t) => (
             <Image
-              source={sorgente}
-              style={{ width: base.w * FATTORE_BASE, height: base.h * FATTORE_BASE }}
-              resizeMode="contain"
+              key={t.chiave}
+              source={t.sorgente}
               resizeMethod="scale"
+              fadeDuration={0}
+              style={{
+                position: 'absolute',
+                left: t.i * t.lato * baseL.rapporto,
+                top: t.j * t.lato * baseL.rapporto,
+                // un decimo di pixel in più evita sottili fessure tra le tessere
+                width: t.lato * baseL.rapporto + 0.1,
+                height: t.lato * baseL.rapporto + 0.1,
+              }}
             />
-          </Ingrandita>
-          <Ingrandita fattore={FATTORE_TESSERE} base={base}>
-            {tessereVisibili.map((t) => (
-              <Image
-                key={t.chiave}
-                source={t.sorgente}
-                resizeMethod="scale"
-                fadeDuration={0}
-                style={{
-                  position: 'absolute',
-                  left: t.i * t.lato * base.rapporto * FATTORE_TESSERE,
-                  top: t.j * t.lato * base.rapporto * FATTORE_TESSERE,
-                  // un decimo di pixel in più evita sottili fessure tra le tessere
-                  width: (t.lato * base.rapporto + 0.1) * FATTORE_TESSERE,
-                  height: (t.lato * base.rapporto + 0.1) * FATTORE_TESSERE,
-                }}
-              />
-            ))}
-          </Ingrandita>
+          ))}
           {[
             { colore: 'rgba(255,255,255,0.95)', spessore: SPESSORE_PERCORSO + 3, bordo: true }, // bordo bianco
             { spessore: SPESSORE_PERCORSO },
@@ -560,8 +569,8 @@ function MappaZoomabile(
               style={[
                 styles.utente,
                 {
-                  left: utente.x * base.rapporto - DIMENSIONE_UTENTE / 2,
-                  top: utente.y * base.rapporto - DIMENSIONE_UTENTE / 2,
+                  left: utente.x * baseL.rapporto - DIMENSIONE_UTENTE / 2,
+                  top: utente.y * baseL.rapporto - DIMENSIONE_UTENTE / 2,
                   transform: [{ scale: scalaInversa }],
                 },
               ]}
@@ -585,8 +594,8 @@ function MappaZoomabile(
                     {
                       width: 40,
                       height: 40,
-                      left: p.x * base.rapporto - 20,
-                      top: p.y * base.rapporto - 20,
+                      left: p.x * baseL.rapporto - 20,
+                      top: p.y * baseL.rapporto - 20,
                       transform: [{ scale: scalaInversa }],
                     },
                   ]}
@@ -607,8 +616,8 @@ function MappaZoomabile(
                     {
                       width: 36,
                       height: 36,
-                      left: p.x * base.rapporto - 18,
-                      top: p.y * base.rapporto - 18,
+                      left: p.x * baseL.rapporto - 18,
+                      top: p.y * baseL.rapporto - 18,
                       transform: [{ scale: scalaInversa }],
                     },
                   ]}
@@ -629,8 +638,8 @@ function MappaZoomabile(
                     {
                       width: D,
                       height: D,
-                      left: p.x * base.rapporto - D / 2,
-                      top: p.y * base.rapporto - D / 2,
+                      left: p.x * baseL.rapporto - D / 2,
+                      top: p.y * baseL.rapporto - D / 2,
                       transform: [{ scale: scalaInversa }],
                     },
                   ]}
@@ -653,8 +662,8 @@ function MappaZoomabile(
                   {
                     width: D,
                     height: D,
-                    left: p.x * base.rapporto - D / 2,
-                    top: p.y * base.rapporto - D / 2,
+                    left: p.x * baseL.rapporto - D / 2,
+                    top: p.y * baseL.rapporto - D / 2,
                     transform: [{ scale: scalaInversa }],
                   },
                   nomiVisibili.has(p.id) && styles.markerConNome,
