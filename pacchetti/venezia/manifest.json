@@ -1,5 +1,5 @@
 {
- "versione": "702550c8e227",
+ "versione": "8bcfb06e9688",
  "file": [
   {
    "path": "assets/aguzza/bocche-palazzo-ducale.webp",
@@ -9358,8 +9358,8 @@
   {
    "path": "dati/eventi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/veneto-app/main/pacchetti/venezia/dati/eventi.json",
-   "sha256": "a8c3f1795187ad1691f4b39aa5c10743f0d03dd27e61161ef2c7ef76dd4a21fe",
-   "byte": 22714
+   "sha256": "80b9ae70fd5228c23c36e1d54247a8168290a49ec6feb72dcb684d2e9518a77c",
+   "byte": 17324
   },
   {
    "path": "dati/immagini.json",
@@ -9536,6 +9536,13 @@
     "altro"
    ],
    "byte": 1065680
+  },
+  {
+   "versione": "8bcfb06e9688",
+   "da": "702550c8e227",
+   "data": "2026-12-01",
+   "eventi_nuovi": 2,
+   "byte": 17324
   }
  ]
 }

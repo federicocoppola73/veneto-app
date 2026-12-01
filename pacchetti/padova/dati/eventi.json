@@ -2,159 +2,6 @@
   "_nota": "Eventi di Padova. Generato da strumenti/calendario.py a partire da eventi.xlsx (solo le righe con PUBBLICARE = S).",
   "eventi": [
     {
-      "nome": "22Simba",
-      "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
-      },
-      "inizio": "2026-11-20",
-      "fine": "2026-11-20",
-      "luogo": "Gran Teatro Geox",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Concerto di 22Simba al Gran Teatro Geox.",
-        "en": "Concert by 22Simba at the Gran Teatro Geox.",
-        "fr": "Concert de 22Simba au Gran Teatro Geox.",
-        "de": "Konzert von 22Simba im Gran Teatro Geox.",
-        "es": "Concierto de 22Simba en el Gran Teatro Geox."
-      },
-      "link": "https://www.musicadalpalco.com/2026/10/06/gran-teatro-geox-padova-2026-27/"
-    },
-    {
-      "nome": "Pagliacci",
-      "tipo": {
-        "it": "Opera",
-        "en": "Opera",
-        "fr": "Opéra",
-        "de": "Oper",
-        "es": "Ópera"
-      },
-      "inizio": "2026-11-20",
-      "fine": "2026-11-22",
-      "luogo": "Teatro Verdi",
-      "luogoId": "teatro-verdi",
-      "descrizione": {
-        "it": "Opera di Leoncavallo, parte della stagione lirica 2026 del Teatro Verdi.",
-        "en": "Opera by Leoncavallo, part of the 2026 opera season at the Teatro Verdi.",
-        "fr": "Opéra de Leoncavallo, dans la saison lyrique 2026 du Teatro Verdi.",
-        "de": "Oper von Leoncavallo, Teil der Opernsaison 2026 im Teatro Verdi.",
-        "es": "Ópera de Leoncavallo, parte de la temporada lírica 2026 del Teatro Verdi."
-      },
-      "link": "https://www.turismopadova.it/en/events/padua-opera-season-2/"
-    },
-    {
-      "nome": "Gusto Fair",
-      "tipo": {
-        "it": "Fiera",
-        "en": "Fair",
-        "fr": "Salon",
-        "de": "Messe",
-        "es": "Feria"
-      },
-      "inizio": "2026-11-21",
-      "fine": "2026-11-23",
-      "luogo": "Fiera di Padova (PadovaFiere)",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Fiera enogastronomica dedicata a food e beverage.",
-        "en": "Food and drink fair.",
-        "fr": "Salon de la gastronomie et des boissons.",
-        "de": "Messe für Gastronomie und Getränke.",
-        "es": "Feria de gastronomía y bebidas."
-      },
-      "link": "https://gustofair.it/"
-    },
-    {
-      "nome": "Hans Zimmer Tribute by Ensemble Symphony Orchestra",
-      "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
-      },
-      "inizio": "2026-11-21",
-      "fine": "2026-11-21",
-      "luogo": "Gran Teatro Geox",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Concerto di Hans Zimmer Tribute by Ensemble Symphony Orchestra al Gran Teatro Geox.",
-        "en": "Concert by Hans Zimmer Tribute by Ensemble Symphony Orchestra at the Gran Teatro Geox.",
-        "fr": "Concert de Hans Zimmer Tribute by Ensemble Symphony Orchestra au Gran Teatro Geox.",
-        "de": "Konzert von Hans Zimmer Tribute by Ensemble Symphony Orchestra im Gran Teatro Geox.",
-        "es": "Concierto de Hans Zimmer Tribute by Ensemble Symphony Orchestra en el Gran Teatro Geox."
-      },
-      "link": "https://www.musicadalpalco.com/2026/10/06/gran-teatro-geox-padova-2026-27/"
-    },
-    {
-      "nome": "Malika Ayane",
-      "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
-      },
-      "inizio": "2026-11-24",
-      "fine": "2026-11-24",
-      "luogo": "Gran Teatro Geox",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Concerto di Malika Ayane al Gran Teatro Geox.",
-        "en": "Concert by Malika Ayane at the Gran Teatro Geox.",
-        "fr": "Concert de Malika Ayane au Gran Teatro Geox.",
-        "de": "Konzert von Malika Ayane im Gran Teatro Geox.",
-        "es": "Concierto de Malika Ayane en el Gran Teatro Geox."
-      },
-      "link": "https://www.musicadalpalco.com/2026/10/06/gran-teatro-geox-padova-2026-27/"
-    },
-    {
-      "nome": "Francesca Michielin",
-      "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
-      },
-      "inizio": "2026-11-25",
-      "fine": "2026-11-25",
-      "luogo": "Gran Teatro Geox",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Concerto di Francesca Michielin al Gran Teatro Geox.",
-        "en": "Concert by Francesca Michielin at the Gran Teatro Geox.",
-        "fr": "Concert de Francesca Michielin au Gran Teatro Geox.",
-        "de": "Konzert von Francesca Michielin im Gran Teatro Geox.",
-        "es": "Concierto de Francesca Michielin en el Gran Teatro Geox."
-      },
-      "link": "https://www.musicadalpalco.com/2026/10/06/gran-teatro-geox-padova-2026-27/"
-    },
-    {
-      "nome": "Padova Inkshow",
-      "tipo": {
-        "it": "Fiera",
-        "en": "Fair",
-        "fr": "Salon",
-        "de": "Messe",
-        "es": "Feria"
-      },
-      "inizio": "2026-11-27",
-      "fine": "2026-11-29",
-      "luogo": "Fiera di Padova (PadovaFiere)",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Fiera-convention dedicata al mondo del tatuaggio.",
-        "en": "Fair and convention dedicated to tattooing.",
-        "fr": "Salon et convention consacrés au tatouage.",
-        "de": "Messe und Convention rund um Tätowierungen.",
-        "es": "Feria y convención dedicadas al mundo del tatuaje."
-      }
-    },
-    {
       "nome": "Madame",
       "tipo": {
         "it": "Concerto",
@@ -197,6 +44,27 @@
         "es": "Concierto de Arisa en el Gran Teatro Geox."
       },
       "link": "https://songkick.com/concerts/43074599-arisa-at-gran-teatro-geox"
+    },
+    {
+      "nome": "Natale a Padova – Bach: Oratorio di Natale",
+      "tipo": {
+        "it": "Concerto",
+        "en": "Concert",
+        "fr": "Concert",
+        "de": "Konzert",
+        "es": "Concierto"
+      },
+      "inizio": "2026-12-21",
+      "fine": "2026-12-21",
+      "luogo": "Conservatorio Pollini",
+      "descrizione": {
+        "it": "Concerto nell'ambito di Natale a Padova: sono eseguite la prima, la seconda, la terza e la sesta cantata dell'Oratorio di Natale di Johann Sebastian Bach.",
+        "en": "Concert as part of Christmas in Padua: the first, second, third and sixth cantatas of Johann Sebastian Bach's Christmas Oratorio are performed.",
+        "fr": "Concert dans le cadre de Noël à Padoue : sont exécutées les première, deuxième, troisième et sixième cantates de l'Oratorio de Noël de Jean-Sébastien Bach.",
+        "de": "Konzert im Rahmen von Weihnachten in Padua: Aufgeführt werden die erste, zweite, dritte und sechste Kantate des Weihnachtsoratoriums von Johann Sebastian Bach.",
+        "es": "Concierto dentro de la Navidad en Padua: se interpretan la primera, la segunda, la tercera y la sexta cantata del Oratorio de Navidad de Johann Sebastian Bach."
+      },
+      "link": "https://www.turismopadova.it/evento/natale-a-padova-bach-oratorio-di-natale/"
     },
     {
       "nome": "La Traviata",

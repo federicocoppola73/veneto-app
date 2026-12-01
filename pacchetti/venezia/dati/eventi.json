@@ -77,50 +77,6 @@
   ],
   "eventi": [
     {
-      "nome": "1948-1958. Il vetro di Murano e la Biennale di Venezia",
-      "tipo": {
-        "it": "Mostra",
-        "en": "Exhibition",
-        "fr": "Exposition",
-        "de": "Ausstellung",
-        "es": "Exposición"
-      },
-      "inizio": "2026-04-19",
-      "fine": "2026-11-22",
-      "luogo": "San Giorgio Maggiore",
-      "luogoId": "san-giorgio-maggiore",
-      "descrizione": {
-        "it": "Terzo capitolo della storia del vetro di Murano alla Biennale, dedicato agli anni 1948-1958.",
-        "en": "Third chapter of the story of Murano glass at the Biennale, devoted to the years 1948-1958.",
-        "fr": "Troisième chapitre de l'histoire du verre de Murano à la Biennale, consacré aux années 1948-1958.",
-        "de": "Drittes Kapitel der Geschichte des Muranoglases auf der Biennale, den Jahren 1948-1958 gewidmet.",
-        "es": "Tercer capítulo de la historia del vidrio de Murano en la Bienal, dedicado a los años 1948-1958."
-      },
-      "link": "https://lestanzedelvetro.org/"
-    },
-    {
-      "nome": "TransLucent. La forma della luce",
-      "tipo": {
-        "it": "Mostra",
-        "en": "Exhibition",
-        "fr": "Exposition",
-        "de": "Ausstellung",
-        "es": "Exposición"
-      },
-      "inizio": "2026-09-10",
-      "fine": "2026-11-22",
-      "luogo": "Gallerie dell'Accademia",
-      "luogoId": "accademia",
-      "descrizione": {
-        "it": "Sculture in vetro di Leiko Ikemura in dialogo con i capolavori del museo.",
-        "en": "Glass sculptures by Leiko Ikemura in dialogue with the museum's masterpieces.",
-        "fr": "Sculptures en verre de Leiko Ikemura en dialogue avec les chefs-d'œuvre du musée.",
-        "de": "Glasskulpturen von Leiko Ikemura im Dialog mit den Meisterwerken des Museums.",
-        "es": "Esculturas de vidrio de Leiko Ikemura en diálogo con las obras maestras del museo."
-      },
-      "link": "https://www.gallerieaccademia.it/"
-    },
-    {
       "nome": "Nel segno di Venezia. La donazione Favaretto Rubelli",
       "tipo": {
         "it": "Mostra",
@@ -141,50 +97,6 @@
         "es": "Dibujos de maestros venecianos donados por Alessandro Favaretto Rubelli."
       },
       "link": "https://carezzonico.visitmuve.it/"
-    },
-    {
-      "nome": "Biennale Arte 2026: In Minor Keys",
-      "tipo": {
-        "it": "Mostra",
-        "en": "Exhibition",
-        "fr": "Exposition",
-        "de": "Ausstellung",
-        "es": "Exposición"
-      },
-      "inizio": "2026-10-01",
-      "fine": "2026-11-22",
-      "luogo": "Giardini della Biennale",
-      "luogoId": "giardini-biennale",
-      "descrizione": {
-        "it": "La celebre mostra internazionale d'arte contemporanea.",
-        "en": "The famous international exhibition of contemporary art.",
-        "fr": "La célèbre exposition internationale d'art contemporain.",
-        "de": "Die berühmte internationale Ausstellung zeitgenössischer Kunst.",
-        "es": "La célebre exposición internacional de arte contemporáneo."
-      },
-      "link": "https://www.labiennale.org/"
-    },
-    {
-      "nome": "Jenny Saville e Nicolás Lamas",
-      "tipo": {
-        "it": "Mostra",
-        "en": "Exhibition",
-        "fr": "Exposition",
-        "de": "Ausstellung",
-        "es": "Exposición"
-      },
-      "inizio": "2026-10-01",
-      "fine": "2026-11-22",
-      "luogo": "Ca' Pesaro",
-      "luogoId": "ca-pesaro",
-      "descrizione": {
-        "it": "Personali e installazioni d'arte contemporanea.",
-        "en": "Solo shows and contemporary art installations.",
-        "fr": "Expositions personnelles et installations d'art contemporain.",
-        "de": "Einzelausstellungen und Installationen zeitgenössischer Kunst.",
-        "es": "Exposiciones individuales e instalaciones de arte contemporáneo."
-      },
-      "link": "https://capesaro.visitmuve.it/mostra/corpus-serialis/"
     },
     {
       "nome": "Michael Armitage e Amar Kanwar",
@@ -209,27 +121,6 @@
       "link": "https://www.espoarte.net/arte/quartetto-veneziano-2-michael-armitage-e-amar-kanwar-a-palazzo-grassi/"
     },
     {
-      "nome": "Heinz Mack. Color in Forma",
-      "tipo": {
-        "it": "Mostra",
-        "en": "Exhibition",
-        "fr": "Exposition",
-        "de": "Ausstellung",
-        "es": "Exposición"
-      },
-      "inizio": "2026-10-18",
-      "fine": "2026-11-22",
-      "luogo": "Palazzo Bembo",
-      "descrizione": {
-        "it": "Retrospettiva per il 95° compleanno dell'artista tedesco, protagonista del gruppo ZERO.",
-        "en": "Retrospective for the 95th birthday of the German artist, a leading figure of the ZERO group.",
-        "fr": "Rétrospective pour les 95 ans de l'artiste allemand, figure majeure du groupe ZERO.",
-        "de": "Retrospektive zum 95. Geburtstag des deutschen Künstlers, einer zentralen Figur der Gruppe ZERO.",
-        "es": "Retrospectiva por el 95 cumpleaños del artista alemán, protagonista del grupo ZERO."
-      },
-      "link": "https://www.finestresullarte.info/citta/venezia"
-    },
-    {
       "nome": "L'inizio ci assale. Luca Bertolo",
       "tipo": {
         "it": "Mostra",
@@ -249,28 +140,6 @@
         "es": "Exposición de pintura de Luca Bertolo."
       },
       "link": "https://www.finestresullarte.info/citta/venezia"
-    },
-    {
-      "nome": "Fedora di Umberto Giordano",
-      "tipo": {
-        "it": "Opera",
-        "en": "Opera",
-        "fr": "Opéra",
-        "de": "Oper",
-        "es": "Ópera"
-      },
-      "inizio": "2026-11-13",
-      "fine": "2026-11-22",
-      "luogo": "Teatro La Fenice",
-      "luogoId": "teatro-la-fenice",
-      "descrizione": {
-        "it": "Inaugurazione della Stagione Lirica 2026-2027 del Teatro La Fenice.",
-        "en": "Opening of the 2026-2027 opera season at the Teatro La Fenice.",
-        "fr": "Ouverture de la saison lyrique 2026-2027 du Teatro La Fenice.",
-        "de": "Eröffnung der Opernsaison 2026-2027 des Teatro La Fenice.",
-        "es": "Inauguración de la temporada lírica 2026-2027 del Teatro La Fenice."
-      },
-      "link": "https://www.teatrolafenice.it/event/fedora/"
     },
     {
       "nome": "Fucina degli Angeli. Peggy Guggenheim e il vetro artistico del Novecento",
@@ -295,29 +164,7 @@
       "link": "https://www.guggenheim-venice.it/"
     },
     {
-      "nome": "Festa della Madonna della Salute",
-      "tipo": {
-        "it": "Festa religiosa",
-        "en": "Religious feast",
-        "fr": "Fête religieuse",
-        "de": "Kirchliches Fest",
-        "es": "Fiesta religiosa"
-      },
-      "inizio": "2026-11-21",
-      "fine": "2026-11-21",
-      "luogo": "Basilica della Salute",
-      "luogoId": "salute",
-      "descrizione": {
-        "it": "La festa più sentita dai veneziani: pellegrinaggio alla basilica sul ponte votivo di barche costruito sul Canal Grande, candele alla Madonna e castradina.",
-        "en": "The feast Venetians hold dearest: a pilgrimage to the basilica across the votive bridge of boats built over the Grand Canal, candles for the Madonna and castradina (mutton stew).",
-        "fr": "La fête la plus chère aux Vénitiens : pèlerinage à la basilique par le pont votif de bateaux construit sur le Grand Canal, cierges à la Vierge et castradina (ragoût de mouton).",
-        "de": "Das Fest, das den Venezianern am meisten am Herzen liegt: Wallfahrt zur Basilika über die Votivbrücke aus Booten auf dem Canal Grande, Kerzen für die Madonna und Castradina (Hammeleintopf).",
-        "es": "La fiesta más sentida por los venecianos: peregrinación a la basílica por el puente votivo de barcas construido sobre el Gran Canal, velas a la Virgen y castradina (guiso de cordero)."
-      },
-      "link": "https://www.basilicasalutevenezia.it/"
-    },
-    {
-      "nome": "Concerto inaugurale della Stagione Sinfonica (Frizza)",
+      "nome": "Alevtina Ioffe dirige Čajkovskij e Rachmaninov",
       "tipo": {
         "it": "Concerto",
         "en": "Concert",
@@ -325,18 +172,18 @@
         "de": "Konzert",
         "es": "Concierto"
       },
-      "inizio": "2026-11-28",
-      "fine": "2026-11-29",
+      "inizio": "2026-12-04",
+      "fine": "2026-12-06",
       "luogo": "Teatro La Fenice",
       "luogoId": "teatro-la-fenice",
       "descrizione": {
-        "it": "Concerto diretto da Riccardo Frizza che inaugura la Stagione Sinfonica 2026-2027 del Teatro La Fenice.",
-        "en": "Concert conducted by Riccardo Frizza opening the 2026-2027 symphonic season at the Teatro La Fenice.",
-        "fr": "Concert dirigé par Riccardo Frizza qui ouvre la saison symphonique 2026-2027 du Teatro La Fenice.",
-        "de": "Konzert unter der Leitung von Riccardo Frizza zur Eröffnung der Sinfoniesaison 2026-2027 des Teatro La Fenice.",
-        "es": "Concierto dirigido por Riccardo Frizza que inaugura la temporada sinfónica 2026-2027 del Teatro La Fenice."
+        "it": "Concerto sinfonico della stagione 2026-2027 del Teatro La Fenice, con musiche di Čajkovskij e Rachmaninov dirette da Alevtina Ioffe.",
+        "en": "Symphonic concert of the 2026-2027 season at the Teatro La Fenice, with music by Tchaikovsky and Rachmaninoff conducted by Alevtina Ioffe.",
+        "fr": "Concert symphonique de la saison 2026-2027 du Teatro La Fenice, avec des œuvres de Tchaïkovski et Rachmaninov dirigées par Alevtina Ioffe.",
+        "de": "Sinfoniekonzert der Saison 2026-2027 im Teatro La Fenice mit Werken von Tschaikowski und Rachmaninow unter der Leitung von Alevtina Ioffe.",
+        "es": "Concierto sinfónico de la temporada 2026-2027 del Teatro La Fenice, con obras de Chaikovski y Rachmaninov dirigidas por Alevtina Ioffe."
       },
-      "link": "https://www.teatrolafenice.it/event/concertoriccardofrizzasinopoliperosi/"
+      "link": "https://www.teatrolafenice.it/en/event/alevtinaioffetchaikovskyrachmaninov/"
     },
     {
       "nome": "Mario Brunello - Bach e Scipriani",
@@ -403,6 +250,28 @@
         "es": "Gala de danza con grandes estrellas internacionales en el escenario del Teatro La Fenice."
       },
       "link": "https://www.teatrolafenice.it/event/les-etoiles/"
+    },
+    {
+      "nome": "Marco Gemmani e la Cappella Marciana",
+      "tipo": {
+        "it": "Concerto",
+        "en": "Concert",
+        "fr": "Concert",
+        "de": "Konzert",
+        "es": "Concierto"
+      },
+      "inizio": "2026-12-15",
+      "fine": "2026-12-16",
+      "luogo": "Basilica di San Marco",
+      "luogoId": "basilica-san-marco",
+      "descrizione": {
+        "it": "Concerto della Cappella Marciana diretta da Marco Gemmani nella Basilica di San Marco, nella stagione 2026-2027 del Teatro La Fenice.",
+        "en": "Concert by the Cappella Marciana conducted by Marco Gemmani in St Mark's Basilica, part of the 2026-2027 season of the Teatro La Fenice.",
+        "fr": "Concert de la Cappella Marciana dirigée par Marco Gemmani dans la basilique Saint-Marc, dans la saison 2026-2027 du Teatro La Fenice.",
+        "de": "Konzert der Cappella Marciana unter der Leitung von Marco Gemmani im Markusdom, Teil der Saison 2026-2027 des Teatro La Fenice.",
+        "es": "Concierto de la Cappella Marciana dirigida por Marco Gemmani en la Basílica de San Marcos, dentro de la temporada 2026-2027 del Teatro La Fenice."
+      },
+      "link": "https://www.teatrolafenice.it/en/event/marco-gemmani-e-la-cappella-marciana/"
     },
     {
       "nome": "Concerto diretto da Stanislav Kochanovsky",
