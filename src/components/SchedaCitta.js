@@ -4,7 +4,7 @@
 // - acquistata e scaricata: badge "Acquistata", Apri + cestino; con un aggiornamento anche Aggiorna (e badge "Novità")
 // - acquistata ma non sul telefono (cancellata, o comprata mentre c'era la prova): badge "Acquistata" + Scarica
 import { ActivityIndicator, Image, Pressable, StyleSheet, Text, View } from 'react-native';
-import { MOSTRA_ACQUISTA } from '../acquisti';
+import { ACQUISTI_SIMULATI, MOSTRA_ACQUISTA } from '../acquisti';
 import {
   IconaAggiorna,
   IconaCarrello,
@@ -92,7 +92,7 @@ export default function SchedaCitta({
                   <Text style={styles.mb}>· {Math.ceil(citta.dimensione_prova_mb)} MB</Text>
                 ) : null}
               </Pressable>
-              {MOSTRA_ACQUISTA ? (
+              {MOSTRA_ACQUISTA && ACQUISTI_SIMULATI ? (
                 <Pressable
                   onPress={onAcquista}
                   style={({ pressed }) => [styles.pulsante, styles.scuro, pressed && styles.premuto]}
@@ -103,6 +103,11 @@ export default function SchedaCitta({
                     {prezzo ? `${t.acquista} ${prezzo}` : t.acquista}
                   </Text>
                 </Pressable>
+              ) : MOSTRA_ACQUISTA ? (
+                // Acquisti veri non ancora collegati: pulsante spento, senza finestre di errore
+                <View style={[styles.pulsante, styles.scuro, styles.spento]} accessibilityRole="button" accessibilityState={{ disabled: true }}>
+                  <Text style={styles.testoScuro} numberOfLines={1}>{t.acquistaPresto}</Text>
+                </View>
               ) : null}
             </>
           ) : completaInstallata ? (
@@ -201,6 +206,7 @@ const styles = StyleSheet.create({
   scuro: { backgroundColor: VERDE },
   cestino: { width: 44, backgroundColor: '#fff', borderWidth: 1.5, borderColor: '#d6cfbf', paddingHorizontal: 0 },
   premuto: { opacity: 0.75 },
+  spento: { opacity: 0.45 },
   testoChiaro: { color: VERDE, fontSize: 14, fontWeight: '700' },
   testoScuro: { color: '#fff', fontSize: 14, fontWeight: '700', flexShrink: 1 },
   mb: { color: GRIGIO, fontSize: 11.5, fontWeight: '500' },
