@@ -64,7 +64,8 @@
         "expo-media-library",
         {
           "savePhotosPermission": "La cartolina viene salvata nelle foto del telefono. L'app non legge né invia le altre foto.",
-          "isAccessMediaLocationEnabled": false
+          "isAccessMediaLocationEnabled": false,
+          "granularPermissions": []
         }
       ],
       "expo-sharing",
