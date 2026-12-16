@@ -98,6 +98,9 @@ function segnalazioneApp(d) {
     modello: pulisci(d.modello, 80),
     lingua: pulisci(d.lingua, 5),
   };
+  // Senza descrizione non si capisce cosa non va: la segnalazione non si registra. Si risponde "ok" (e non errore)
+  // perché le versioni vecchie dell'app, che permettono di inviare il modulo vuoto, non la rimandino a ogni avvio.
+  if (s.descrizione.replace(/\s/g, '').length < 5) return risposta({ ok: true, scartata: true });
   const emailValida = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.email);
   const foglio = foglioCon(NOME_FOGLIO_APP, INTESTAZIONE_APP);
   if (s.id && foglio.getRange('K:K').createTextFinder(s.id).matchEntireCell(true).findNext()) {
