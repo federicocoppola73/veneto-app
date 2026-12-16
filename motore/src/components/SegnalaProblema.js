@@ -96,6 +96,9 @@ function FinestraSegnalazione({ ambito, luogo, citta: cittaApp, lingua, t, onChi
   const citta = app ? cittaApp : nomeCitta();
   const tipi = app ? TIPI_APP : TIPI_SEGNALAZIONE;
   const prefisso = app ? 'sapp_' : 'seg_';
+  // la descrizione è obbligatoria per i problemi dell'app (senza non si capisce cosa non va) e per "altro" sui luoghi
+  const descrObbligatoria = app || tipo === 'altro';
+  const descrizioneOk = !descrObbligatoria || descrizione.trim().length >= 5;
   const emailValida = !email.trim() || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
 
   async function scegliFoto() {
@@ -116,7 +119,7 @@ function FinestraSegnalazione({ ambito, luogo, citta: cittaApp, lingua, t, onChi
   }
 
   async function invia() {
-    if (!tipo || !emailValida || stato === 'invio') return;
+    if (!tipo || !emailValida || !descrizioneOk || stato === 'invio') return;
     setStato('invio');
     const esito = await inviaSegnalazione({
       ambito,
@@ -132,7 +135,7 @@ function FinestraSegnalazione({ ambito, luogo, citta: cittaApp, lingua, t, onChi
   }
 
   const finito = stato === 'inviata' || stato === 'in_attesa' || stato === 'limite';
-  const pronto = !!tipo && emailValida;
+  const pronto = !!tipo && emailValida && descrizioneOk;
   const sottotitolo = app
     ? t('sapp_sottotitolo')
     : t('seg_scheda').replace('{luogo}', luogo.nome).replace('{citta}', citta);
@@ -197,7 +200,7 @@ function FinestraSegnalazione({ ambito, luogo, citta: cittaApp, lingua, t, onChi
                 })}
               </View>
 
-              <Text style={styles.etichetta}>{t('seg_descrizione')}</Text>
+              <Text style={styles.etichetta}>{t(descrObbligatoria ? 'seg_descrizioneObbl' : 'seg_descrizione')}</Text>
               <TextInput
                 value={descrizione}
                 onChangeText={setDescrizione}
@@ -205,9 +208,10 @@ function FinestraSegnalazione({ ambito, luogo, citta: cittaApp, lingua, t, onChi
                 placeholderTextColor="#94a3b8"
                 multiline
                 maxLength={1000}
-                style={styles.campo}
-                accessibilityLabel={t('seg_descrizione')}
+                style={[styles.campo, !!tipo && !descrizioneOk && styles.campoMancante]}
+                accessibilityLabel={t(descrObbligatoria ? 'seg_descrizioneObbl' : 'seg_descrizione')}
               />
+              {!!tipo && !descrizioneOk ? <Text style={styles.avviso}>{t('seg_descrizioneServe')}</Text> : null}
 
               {app && (
                 <>
@@ -322,6 +326,7 @@ const styles = StyleSheet.create({
     color: '#0f172a',
     textAlignVertical: 'top',
   },
+  campoMancante: { borderColor: '#b45309' },
   campoRiga: { minHeight: 46, textAlignVertical: 'center' },
   notaCampo: { fontSize: 11.5, color: '#64748b', marginTop: 4, lineHeight: 16 },
   aggiungiFoto: {
