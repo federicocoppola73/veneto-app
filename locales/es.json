@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Veneto: Monumenti & altro",
+    "NSLocationWhenInUseUsageDescription": "La ubicación sirve para mostrarte en el mapa e indicarte los monumentos más cercanos. No se guarda ni se envía.",
+    "NSPhotoLibraryUsageDescription": "La foto solo sirve para crear la postal del lugar. No se guarda ni se envía.",
+    "NSCameraUsageDescription": "La cámara solo sirve para hacer la foto de la postal del lugar. La foto no se guarda ni se envía.",
+    "NSPhotoLibraryAddUsageDescription": "La postal se guarda en las fotos del teléfono. La app no lee ni envía tus otras fotos."
+  }
+}
