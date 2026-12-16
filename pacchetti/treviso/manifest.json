@@ -1,5 +1,5 @@
 {
- "versione": "d08871542212",
+ "versione": "6c317dd881b7",
  "file": [
   {
    "path": "assets/aguzza/aguzza-cattedrale-san-pietro-leoni.webp",
@@ -5992,8 +5992,8 @@
   {
    "path": "dati/eventi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/veneto-app/main/pacchetti/treviso/dati/eventi.json",
-   "sha256": "5ea203c2ed6599e7f2417bb56aac4dc7acd5868ef81b704dcfecc21548008f10",
-   "byte": 14559
+   "sha256": "58c1d09bc58931ad09abcabf4053f15c2b8b8f857a5240b56630563c0b054816",
+   "byte": 11282
   },
   {
    "path": "dati/immagini.json",
@@ -6106,6 +6106,12 @@
     "altro"
    ],
    "byte": 315381
+  },
+  {
+   "versione": "6c317dd881b7",
+   "da": "d08871542212",
+   "data": "2026-12-16",
+   "byte": 11282
   }
  ]
 }

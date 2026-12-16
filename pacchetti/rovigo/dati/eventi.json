@@ -46,49 +46,6 @@
       "link": "https://iltaccodibacco.it/rovigo/"
     },
     {
-      "nome": "Musica e Poesia / Musica e Pittura 2026",
-      "tipo": {
-        "it": "Rassegna",
-        "en": "Series",
-        "fr": "Cycle",
-        "de": "Reihe",
-        "es": "Ciclo"
-      },
-      "inizio": "2026-10-11",
-      "fine": "2026-11-29",
-      "luogo": "Rovigo",
-      "descrizione": {
-        "it": "Rassegna pluridecennale che ogni domenica alle 11 propone musica, poesia e pittura, fino al 29 novembre.",
-        "en": "Long-running series that every Sunday at 11 a.m. offers music, poetry and painting, until 29 November.",
-        "fr": "Cycle de longue date qui propose chaque dimanche à 11 h musique, poésie et peinture, jusqu'au 29 novembre.",
-        "de": "Seit Jahrzehnten bestehende Reihe mit Musik, Lyrik und Malerei, jeden Sonntag um 11 Uhr, bis zum 29. November.",
-        "es": "Ciclo de larga trayectoria que cada domingo a las 11 ofrece música, poesía y pintura, hasta el 29 de noviembre."
-      },
-      "link": "https://www.rovigoinfocitta.it/news/eventi-e-manifestazioni/"
-    },
-    {
-      "nome": "Danilo Rea - Sakamoto & Me",
-      "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
-      },
-      "inizio": "2026-11-27",
-      "fine": "2026-11-27",
-      "luogo": "Teatro Sociale",
-      "luogoId": "teatro-sociale",
-      "descrizione": {
-        "it": "Concerto di Danilo Rea, alle 20 al Teatro Sociale.",
-        "en": "Concert by Danilo Rea, at 8 p.m. at the Teatro Sociale.",
-        "fr": "Concert de Danilo Rea, à 20 h au Teatro Sociale.",
-        "de": "Konzert von Danilo Rea um 20 Uhr im Teatro Sociale.",
-        "es": "Concierto de Danilo Rea, a las 20 h en el Teatro Sociale."
-      },
-      "link": "https://www.canzoni.it/concerti/italia/rovigo/"
-    },
-    {
       "nome": "La Sirenetta - La voce dell'Oceano",
       "tipo": {
         "it": "Musical",
@@ -108,27 +65,6 @@
         "es": "Musical a las 17 h del 19 de diciembre. El lugar exacto debe verificarse en la web de venta de entradas."
       },
       "link": "https://www.ticketone.it/cityd/rovigo-2168/teatro-58/"
-    },
-    {
-      "nome": "Domenica al Museo: ingresso gratuito",
-      "tipo": {
-        "it": "Iniziativa",
-        "en": "Initiative",
-        "fr": "Initiative",
-        "de": "Initiative",
-        "es": "Iniciativa"
-      },
-      "inizio": "2026-12-06",
-      "fine": "2026-12-06",
-      "luogo": "Musei civici di Rovigo",
-      "descrizione": {
-        "it": "Ingresso gratuito ai musei civici ogni prima domenica del mese. Qui è indicata la data di dicembre.",
-        "en": "Free admission to the civic museums on the first Sunday of every month. The December date is shown here.",
-        "fr": "Entrée gratuite dans les musées municipaux le premier dimanche de chaque mois. La date de décembre est indiquée ici.",
-        "de": "Freier Eintritt in die städtischen Museen an jedem ersten Sonntag im Monat. Hier ist der Termin im Dezember angegeben.",
-        "es": "Entrada gratuita a los museos municipales el primer domingo de cada mes. Aquí se indica la fecha de diciembre."
-      },
-      "link": "https://www.rovigoinfocitta.it/news/eventi-e-manifestazioni/"
     },
     {
       "nome": "Omaggio a Morricone - Musiche da Oscar",

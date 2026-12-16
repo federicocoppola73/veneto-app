@@ -164,94 +164,6 @@
       "link": "https://www.guggenheim-venice.it/"
     },
     {
-      "nome": "Alevtina Ioffe dirige Čajkovskij e Rachmaninov",
-      "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
-      },
-      "inizio": "2026-12-04",
-      "fine": "2026-12-06",
-      "luogo": "Teatro La Fenice",
-      "luogoId": "teatro-la-fenice",
-      "descrizione": {
-        "it": "Concerto sinfonico della stagione 2026-2027 del Teatro La Fenice, con musiche di Čajkovskij e Rachmaninov dirette da Alevtina Ioffe.",
-        "en": "Symphonic concert of the 2026-2027 season at the Teatro La Fenice, with music by Tchaikovsky and Rachmaninoff conducted by Alevtina Ioffe.",
-        "fr": "Concert symphonique de la saison 2026-2027 du Teatro La Fenice, avec des œuvres de Tchaïkovski et Rachmaninov dirigées par Alevtina Ioffe.",
-        "de": "Sinfoniekonzert der Saison 2026-2027 im Teatro La Fenice mit Werken von Tschaikowski und Rachmaninow unter der Leitung von Alevtina Ioffe.",
-        "es": "Concierto sinfónico de la temporada 2026-2027 del Teatro La Fenice, con obras de Chaikovski y Rachmaninov dirigidas por Alevtina Ioffe."
-      },
-      "link": "https://www.teatrolafenice.it/en/event/alevtinaioffetchaikovskyrachmaninov/"
-    },
-    {
-      "nome": "Mario Brunello - Bach e Scipriani",
-      "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
-      },
-      "inizio": "2026-12-05",
-      "fine": "2026-12-05",
-      "luogo": "Auditorium Lo Squero",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Concerto di Mario Brunello (violoncello) con musiche di Bach e Francesco Paolo Scipriani all'Auditorium Lo Squero, sabato alle 16:30.",
-        "en": "Concert by Mario Brunello (cello) with music by Bach and Francesco Paolo Scipriani at the Auditorium Lo Squero, Saturday at 4:30 pm.",
-        "fr": "Concert de Mario Brunello (violoncelle) avec des œuvres de Bach et Francesco Paolo Scipriani à l'Auditorium Lo Squero, le samedi à 16h30.",
-        "de": "Konzert von Mario Brunello (Violoncello) mit Werken von Bach und Francesco Paolo Scipriani im Auditorium Lo Squero, samstags um 16:30 Uhr.",
-        "es": "Concierto de Mario Brunello (violonchelo) con música de Bach y Francesco Paolo Scipriani en el Auditorium Lo Squero, sábados a las 16:30."
-      },
-      "link": "https://concertisticlassica.com/auditorium-lo-squero-di-venezia-la-stagione-di-concerti-2026/"
-    },
-    {
-      "nome": "Quartetto di Venezia - Paesaggi a quattro voci",
-      "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
-      },
-      "inizio": "2026-12-12",
-      "fine": "2026-12-12",
-      "luogo": "Auditorium Lo Squero",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Concerto del Quartetto di Venezia con musiche di Haydn, Schubert e Cacioppo all'Auditorium Lo Squero, sabato alle 16:30. Concerto conclusivo della stagione.",
-        "en": "Concert by the Quartetto di Venezia with music by Haydn, Schubert and Cacioppo at the Auditorium Lo Squero, Saturday at 4:30 pm. Final concert of the season.",
-        "fr": "Concert du Quartetto di Venezia avec des œuvres de Haydn, Schubert et Cacioppo à l'Auditorium Lo Squero, le samedi à 16h30. Concert final de la saison.",
-        "de": "Konzert des Quartetto di Venezia mit Werken von Haydn, Schubert und Cacioppo im Auditorium Lo Squero, samstags um 16:30 Uhr. Abschlusskonzert der Saison.",
-        "es": "Concierto del Quartetto di Venezia con música de Haydn, Schubert y Cacioppo en el Auditorium Lo Squero, sábados a las 16:30. Concierto final de la temporada."
-      },
-      "link": "https://concertisticlassica.com/auditorium-lo-squero-di-venezia-la-stagione-di-concerti-2026/"
-    },
-    {
-      "nome": "Les Étoiles - Gala di Danza",
-      "tipo": {
-        "it": "Balletto",
-        "en": "Ballet",
-        "fr": "Ballet",
-        "de": "Ballett",
-        "es": "Ballet"
-      },
-      "inizio": "2026-12-12",
-      "fine": "2026-12-13",
-      "luogo": "Teatro La Fenice",
-      "luogoId": "teatro-la-fenice",
-      "descrizione": {
-        "it": "Gala di danza con alcune delle più grandi étoile internazionali sul palco del Teatro La Fenice.",
-        "en": "Dance gala with leading international étoiles on the stage of the Teatro La Fenice.",
-        "fr": "Gala de danse avec de grandes étoiles internationales sur la scène du Teatro La Fenice.",
-        "de": "Tanzgala mit international gefeierten Stars auf der Bühne des Teatro La Fenice.",
-        "es": "Gala de danza con grandes estrellas internacionales en el escenario del Teatro La Fenice."
-      },
-      "link": "https://www.teatrolafenice.it/event/les-etoiles/"
-    },
-    {
       "nome": "Marco Gemmani e la Cappella Marciana",
       "tipo": {
         "it": "Concerto",
@@ -339,6 +251,72 @@
       "link": "https://www.teatrolafenice.it/event/concerto-di-capodanno-2027/"
     },
     {
+      "nome": "Fuochi di Capodanno sul Bacino di San Marco",
+      "tipo": {
+        "it": "Festa",
+        "en": "Celebration",
+        "fr": "Fête",
+        "de": "Fest",
+        "es": "Fiesta"
+      },
+      "inizio": "2026-12-31",
+      "fine": "2026-12-31",
+      "luogo": "Bacino di San Marco",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Spettacolo pirotecnico di mezzanotte sul Bacino di San Marco per salutare il nuovo anno.",
+        "en": "Midnight fireworks display over the St Mark's Basin to welcome the new year.",
+        "fr": "Feux d'artifice de minuit sur le bassin de Saint-Marc pour accueillir la nouvelle année.",
+        "de": "Mitternächtliches Feuerwerk über dem Markusbecken zum Jahreswechsel.",
+        "es": "Espectáculo de fuegos artificiales a medianoche sobre la cuenca de San Marcos para recibir el nuevo año."
+      },
+      "link": "https://www.veneziaunica.it/it/cosa-fare-a-venezia/eventi/capodanno-a-venezia-2027"
+    },
+    {
+      "nome": "Regata delle Befane",
+      "tipo": {
+        "it": "Regata",
+        "en": "Regatta",
+        "fr": "Régate",
+        "de": "Regatta",
+        "es": "Regata"
+      },
+      "inizio": "2027-01-06",
+      "fine": "2027-01-06",
+      "luogo": "Canal Grande",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Tradizionale regata dell'Epifania in Canal Grande, organizzata dalla Reale Società Canottieri Bucintoro.",
+        "en": "Traditional Epiphany regatta on the Grand Canal, organised by the Reale Società Canottieri Bucintoro.",
+        "fr": "Régate traditionnelle de l'Épiphanie sur le Grand Canal, organisée par la Reale Società Canottieri Bucintoro.",
+        "de": "Traditionelle Dreikönigsregatta auf dem Canal Grande, organisiert von der Reale Società Canottieri Bucintoro.",
+        "es": "Regata tradicional de la Epifanía en el Gran Canal, organizada por la Reale Società Canottieri Bucintoro."
+      },
+      "link": "https://live.comune.venezia.it/it/2026/12/venezia-accende-il-capodanno-fuochi-sul-bacino-san-marco-e-festa-anni-90-piazza-ferretto"
+    },
+    {
+      "nome": "Béjart Ballet Lausanne",
+      "tipo": {
+        "it": "Balletto",
+        "en": "Ballet",
+        "fr": "Ballet",
+        "de": "Ballett",
+        "es": "Ballet"
+      },
+      "inizio": "2027-01-13",
+      "fine": "2027-01-17",
+      "luogo": "Teatro La Fenice",
+      "luogoId": "teatro-la-fenice",
+      "descrizione": {
+        "it": "Il Béjart Ballet Lausanne in scena al Teatro La Fenice.",
+        "en": "The Béjart Ballet Lausanne on stage at the Teatro La Fenice.",
+        "fr": "Le Béjart Ballet Lausanne sur la scène du Teatro La Fenice.",
+        "de": "Das Béjart Ballet Lausanne auf der Bühne des Teatro La Fenice.",
+        "es": "El Béjart Ballet Lausanne en el escenario del Teatro La Fenice."
+      },
+      "link": "https://www.teatrolafenice.it/event/bejart-ballet-lausanne/"
+    },
+    {
       "nome": "Carnevale di Venezia 2027",
       "tipo": {
         "it": "Festival",
@@ -403,6 +381,94 @@
         "es": "Ópera de Engelbert Humperdinck en la temporada lírica 2026-2027 del Teatro La Fenice."
       },
       "link": "https://www.teatrolafenice.it/event/hansel-und-gretel/"
+    },
+    {
+      "nome": "Parsons Dance",
+      "tipo": {
+        "it": "Balletto",
+        "en": "Ballet",
+        "fr": "Ballet",
+        "de": "Ballett",
+        "es": "Ballet"
+      },
+      "inizio": "2027-03-04",
+      "fine": "2027-03-06",
+      "luogo": "Teatro La Fenice",
+      "luogoId": "teatro-la-fenice",
+      "descrizione": {
+        "it": "La compagnia Parsons Dance in scena al Teatro La Fenice.",
+        "en": "The Parsons Dance company on stage at the Teatro La Fenice.",
+        "fr": "La compagnie Parsons Dance sur la scène du Teatro La Fenice.",
+        "de": "Die Kompanie Parsons Dance auf der Bühne des Teatro La Fenice.",
+        "es": "La compañía Parsons Dance en el escenario del Teatro La Fenice."
+      },
+      "link": "https://www.teatrolafenice.it/event/parsons-dance/"
+    },
+    {
+      "nome": "Jenůfa di Leoš Janáček",
+      "tipo": {
+        "it": "Opera",
+        "en": "Opera",
+        "fr": "Opéra",
+        "de": "Oper",
+        "es": "Ópera"
+      },
+      "inizio": "2027-03-12",
+      "fine": "2027-03-20",
+      "luogo": "Teatro La Fenice",
+      "luogoId": "teatro-la-fenice",
+      "descrizione": {
+        "it": "Opera di Leoš Janáček in scena al Teatro La Fenice.",
+        "en": "Opera by Leoš Janáček at the Teatro La Fenice.",
+        "fr": "Opéra de Leoš Janáček au Teatro La Fenice.",
+        "de": "Oper von Leoš Janáček im Teatro La Fenice.",
+        "es": "Ópera de Leoš Janáček en el Teatro La Fenice."
+      },
+      "link": "https://www.teatrolafenice.it/event/jenufa/"
+    },
+    {
+      "nome": "Biennale Architettura 2027",
+      "tipo": {
+        "it": "Mostra",
+        "en": "Exhibition",
+        "fr": "Exposition",
+        "de": "Ausstellung",
+        "es": "Exposición"
+      },
+      "inizio": "2027-05-08",
+      "fine": "2027-11-21",
+      "luogo": "Venezia",
+      "luogoId": null,
+      "descrizione": {
+        "it": "20ª Mostra Internazionale di Architettura della Biennale di Venezia, curata da Wang Shu e Lu Wenyu con il titolo «Do Architecture».",
+        "en": "20th International Architecture Exhibition of the Venice Biennale, curated by Wang Shu and Lu Wenyu under the title \"Do Architecture\".",
+        "fr": "20e Exposition internationale d'architecture de la Biennale de Venise, dirigée par Wang Shu et Lu Wenyu, intitulée « Do Architecture ».",
+        "de": "20. Internationale Architekturausstellung der Biennale von Venedig, kuratiert von Wang Shu und Lu Wenyu unter dem Titel „Do Architecture“.",
+        "es": "20.ª Exposición Internacional de Arquitectura de la Bienal de Venecia, comisariada por Wang Shu y Lu Wenyu con el título «Do Architecture»."
+      },
+      "link": "https://www.labiennale.org/it/node/19776"
+    },
+    {
+      "nome": "Vogalonga 2027",
+      "tipo": {
+        "it": "Regata",
+        "en": "Regatta",
+        "fr": "Régate",
+        "de": "Regatta",
+        "es": "Regata"
+      },
+      "inizio": "2027-05-16",
+      "fine": "2027-05-16",
+      "luogo": "Laguna di Venezia e Canal Grande",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Storica voga non competitiva di circa 30 km tra laguna, isole minori e Canal Grande.",
+        "en": "Historic non-competitive rowing event of about 30 km through the lagoon, the minor islands and the Grand Canal.",
+        "fr": "Régate historique non compétitive d'environ 30 km à travers la lagune, les îles mineures et le Grand Canal.",
+        "de": "Historische nicht wettbewerbsmäßige Ruderveranstaltung über rund 30 km durch Lagune, kleinere Inseln und Canal Grande.",
+        "es": "Histórica regata de remo no competitiva de unos 30 km por la laguna, las islas menores y el Gran Canal."
+      },
+      "link": "https://www.veneziaunica.it/en/things-to-do-in-venice/events/vogalonga-2027"
     }
   ]
 }

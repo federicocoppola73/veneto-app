@@ -1,5 +1,5 @@
 {
- "versione": "590ee9b779f7",
+ "versione": "80bb3cb381f4",
  "file": [
   {
    "path": "assets/aguzza/basilica-san-zeno-leoni-protiro.webp",
@@ -6664,8 +6664,8 @@
   {
    "path": "dati/eventi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/veneto-app/main/pacchetti/verona/dati/eventi.json",
-   "sha256": "b1a86e2e6c0978d6ef0e71899f9790dce0ef51cb06003104be3440393127e3fa",
-   "byte": 7749
+   "sha256": "0054aab2aa08e064a5b06c0712c256e54c8fa47383b8d67f242838d39ba71938",
+   "byte": 12217
   },
   {
    "path": "dati/immagini.json",
@@ -6822,6 +6822,13 @@
    "da": "f8b11e814e36",
    "data": "2026-12-01",
    "byte": 7749
+  },
+  {
+   "versione": "80bb3cb381f4",
+   "da": "590ee9b779f7",
+   "data": "2026-12-16",
+   "eventi_nuovi": 4,
+   "byte": 12217
   }
  ]
 }

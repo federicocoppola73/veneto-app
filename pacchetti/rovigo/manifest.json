@@ -1,5 +1,5 @@
 {
- "versione": "6217e5bf1b92",
+ "versione": "ec22da6af28e",
  "file": [
   {
    "path": "assets/aguzza/aguzza-cimitero-angelo.webp",
@@ -6640,8 +6640,8 @@
   {
    "path": "dati/eventi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/veneto-app/main/pacchetti/rovigo/dati/eventi.json",
-   "sha256": "a9d84f2cf218ac29c5550a33ee694afb39df58ec810f1e5bfb59b0fa3d7ec02c",
-   "byte": 7764
+   "sha256": "cd06e89f60da396b5a176b2e2a0dcd378b794422af786ebffd567e7a8bd16ad9",
+   "byte": 4870
   },
   {
    "path": "dati/immagini.json",
@@ -6752,6 +6752,12 @@
    "da": "a66698c6a724",
    "data": "2026-11-20",
    "byte": 276848
+  },
+  {
+   "versione": "ec22da6af28e",
+   "da": "6217e5bf1b92",
+   "data": "2026-12-16",
+   "byte": 4870
   }
  ]
 }

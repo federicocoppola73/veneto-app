@@ -2,6 +2,28 @@
   "_nota": "Eventi di Verona: Teatro Filarmonico e altri spazi, da Fondazione Arena (ottobre 2026). Visite guidate e proiezioni escluse.",
   "eventi": [
     {
+      "nome": "Un museo, una statua. Dall'allestimento del 1926 al Cangrande secondo Scarpa",
+      "tipo": {
+        "it": "Mostra",
+        "en": "Exhibition",
+        "fr": "Exposition",
+        "de": "Ausstellung",
+        "es": "Exposición"
+      },
+      "inizio": "2026-04-24",
+      "fine": "2027-01-10",
+      "luogo": "Museo di Castelvecchio",
+      "luogoId": "museo-di-castelvecchio",
+      "descrizione": {
+        "it": "Percorso espositivo per il centenario del Museo di Castelvecchio: l'allestimento del 1926 e la storia della statua equestre di Cangrande.",
+        "en": "Exhibition marking the centenary of the Castelvecchio Museum: the 1926 display and the history of the equestrian statue of Cangrande.",
+        "fr": "Parcours d'exposition pour le centenaire du Musée de Castelvecchio : l'aménagement de 1926 et l'histoire de la statue équestre de Cangrande.",
+        "de": "Ausstellungsparcours zum 100-jährigen Bestehen des Museums Castelvecchio: die Einrichtung von 1926 und die Geschichte der Reiterstatue des Cangrande.",
+        "es": "Recorrido expositivo por el centenario del Museo de Castelvecchio: el montaje de 1926 y la historia de la estatua ecuestre de Cangrande."
+      },
+      "link": "https://www.visitverona.it/en/events/a-museum-a-statue-from-the-exhibition-of-1926-to-cangrande-according-to-scarpa"
+    },
+    {
       "nome": "Mercatini di Natale di Verona 2026",
       "tipo": {
         "it": "Mercato",
@@ -66,6 +88,28 @@
         "es": "Ópera de Mozart que abre la temporada de ópera y ballet 2027 del Teatro Filarmonico, con motivo del festival Mozart a Verona 2027."
       },
       "link": "https://www.arena.it/en/philharmonic-theatre-verona/2027/the-abduction-from-the-seraglio/"
+    },
+    {
+      "nome": "Fieragricola Tech 2027",
+      "tipo": {
+        "it": "Fiera",
+        "en": "Fair",
+        "fr": "Foire",
+        "de": "Messe",
+        "es": "Feria"
+      },
+      "inizio": "2027-01-27",
+      "fine": "2027-01-28",
+      "luogo": "Veronafiere (Palaexpo)",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Appuntamento di Veronafiere dedicato alle tecnologie per l'agricoltura.",
+        "en": "Veronafiere event dedicated to agricultural technology.",
+        "fr": "Rendez-vous de Veronafiere consacré aux technologies agricoles.",
+        "de": "Veranstaltung der Veronafiere zu Agrartechnologien.",
+        "es": "Cita de Veronafiere dedicada a las tecnologías agrícolas."
+      },
+      "link": "https://www.fieragricola.it/en/fieragricola-tech/useful-information/"
     },
     {
       "nome": "Brahms - Un Requiem tedesco",
@@ -153,6 +197,50 @@
         "es": "Concierto sinfónico de la orquesta de la Fondazione Arena di Verona con las Fuentes de Roma de Respighi."
       },
       "link": "https://www.arena.it/en/philharmonic-theatre-verona/2027/respighi-fountains-of-rome/"
+    },
+    {
+      "nome": "Alzira di Giuseppe Verdi",
+      "tipo": {
+        "it": "Opera",
+        "en": "Opera",
+        "fr": "Opéra",
+        "de": "Oper",
+        "es": "Ópera"
+      },
+      "inizio": "2027-03-14",
+      "fine": "2027-03-21",
+      "luogo": "Teatro Filarmonico",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Opera di Verdi al Teatro Filarmonico, con regia di Manuel Renga e direzione di Renato Palumbo; per la prima volta in scena a Verona.",
+        "en": "Opera by Verdi at the Teatro Filarmonico, directed by Manuel Renga and conducted by Renato Palumbo; staged in Verona for the first time.",
+        "fr": "Opéra de Verdi au Teatro Filarmonico, mise en scène de Manuel Renga et direction de Renato Palumbo ; une première à Vérone.",
+        "de": "Oper von Verdi im Teatro Filarmonico, Regie Manuel Renga, Dirigent Renato Palumbo; erstmals in Verona zu sehen.",
+        "es": "Ópera de Verdi en el Teatro Filarmonico, con dirección escénica de Manuel Renga y musical de Renato Palumbo; por primera vez en Verona."
+      },
+      "link": "https://www.arena.it/teatro-filarmonico-verona/2027/alzira"
+    },
+    {
+      "nome": "104° Arena di Verona Opera Festival",
+      "tipo": {
+        "it": "Festival",
+        "en": "Festival",
+        "fr": "Festival",
+        "de": "Festival",
+        "es": "Festival"
+      },
+      "inizio": "2027-06-11",
+      "fine": "2027-09-11",
+      "luogo": "Arena di Verona",
+      "luogoId": "arena-di-verona",
+      "descrizione": {
+        "it": "Stagione lirica estiva all'Arena, con titoli come La Traviata, Nabucco, Carmen e Aida e serate di gala.",
+        "en": "Summer opera season at the Arena, with titles such as La Traviata, Nabucco, Carmen and Aida, plus gala evenings.",
+        "fr": "Saison lyrique d'été aux Arènes, avec La Traviata, Nabucco, Carmen et Aida, ainsi que des soirées de gala.",
+        "de": "Sommerliche Opernsaison in der Arena mit Titeln wie La Traviata, Nabucco, Carmen und Aida sowie Galaabenden.",
+        "es": "Temporada lírica de verano en la Arena, con títulos como La Traviata, Nabucco, Carmen y Aida, y veladas de gala."
+      },
+      "link": "https://www.arena.it/en/magazine/news/104-arena-di-verona-opera-festival-scopri-il-programma-2027/"
     }
   ]
 }

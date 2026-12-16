@@ -24,48 +24,26 @@
       "link": "https://www.quotidiano.net/magazine/vicenza-mostra-italia-germania-np2hiz3m"
     },
     {
-      "nome": "Gloria - Il Musical",
+      "nome": "Gran concerto di San Silvestro",
       "tipo": {
-        "it": "Musical",
-        "en": "Musical",
-        "fr": "Comédie musicale",
-        "de": "Musical",
-        "es": "Musical"
+        "it": "Concerto",
+        "en": "Concert",
+        "fr": "Concert",
+        "de": "Konzert",
+        "es": "Concierto"
       },
-      "inizio": "2026-11-20",
-      "fine": "2026-11-22",
+      "inizio": "2026-12-31",
+      "fine": "2026-12-31",
       "luogo": "Teatro Comunale Città di Vicenza",
       "luogoId": null,
       "descrizione": {
-        "it": "Musical sul repertorio di Umberto Tozzi, con il pubblico invitato a cantare insieme.",
-        "en": "Musical on the songs of Umberto Tozzi, with the audience invited to sing along.",
-        "fr": "Comédie musicale sur le répertoire d'Umberto Tozzi, le public est invité à chanter.",
-        "de": "Musical zum Repertoire von Umberto Tozzi, das Publikum ist eingeladen mitzusingen.",
-        "es": "Musical sobre el repertorio de Umberto Tozzi, con el público invitado a cantar."
+        "it": "Tradizionale concerto di fine anno con l'Orchestra del Teatro Olimpico, diretto da Giovanni Guzzo.",
+        "en": "Traditional end-of-year concert with the Orchestra del Teatro Olimpico, conducted by Giovanni Guzzo.",
+        "fr": "Concert traditionnel de fin d'année avec l'Orchestra del Teatro Olimpico, sous la direction de Giovanni Guzzo.",
+        "de": "Traditionelles Silvesterkonzert mit dem Orchestra del Teatro Olimpico unter Giovanni Guzzo.",
+        "es": "Concierto tradicional de fin de año con la Orchestra del Teatro Olimpico, dirigida por Giovanni Guzzo."
       },
-      "link": "https://www.umbertotozzi.com/"
-    },
-    {
-      "nome": "Non ho l'età - Mercato antiquariato, collezionismo e vintage",
-      "tipo": {
-        "it": "Mercato",
-        "en": "Market",
-        "fr": "Marché",
-        "de": "Markt",
-        "es": "Mercado"
-      },
-      "inizio": "2026-12-13",
-      "fine": "2026-12-13",
-      "luogo": "Centro storico di Vicenza (piazze e vie)",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Edizione di dicembre, prevista per la seconda domenica del mese: data da confermare sul sito del Comune.",
-        "en": "December edition, expected on the second Sunday of the month: date to be confirmed on the city's website.",
-        "fr": "Édition de décembre, prévue le deuxième dimanche du mois : date à confirmer sur le site de la Ville.",
-        "de": "Dezember-Ausgabe, voraussichtlich am zweiten Sonntag des Monats: Termin auf der Website der Stadt bestätigen.",
-        "es": "Edición de diciembre, prevista para el segundo domingo del mes: fecha por confirmar en la web del Ayuntamiento."
-      },
-      "link": "https://www.comune.vicenza.it/vicenza/eventi/evento.php/210448"
+      "link": "https://www.tcvi.it/it/eventi/stagione/sinfonica-fuori-abbonamento/gran-concerto-di-san-silvestro/"
     },
     {
       "nome": "Lo Schiaccianoci - Compagnia Roma City Ballet",
@@ -86,7 +64,74 @@
         "fr": "Ballet de Tchaïkovski par la Compagnie Roma City Ballet.",
         "de": "Tschaikowski-Ballett der Compagnia Roma City Ballet.",
         "es": "Ballet de Chaikovski por la Compañía Roma City Ballet."
-      }
+      },
+      "link": "https://www.tcvi.it/it/eventi/stagione/danza-fuori-abbonamento/lo-schiaccianoci/"
+    },
+    {
+      "nome": "Gospel in Vicenza 2027",
+      "tipo": {
+        "it": "Concerto",
+        "en": "Concert",
+        "fr": "Concert",
+        "de": "Konzert",
+        "es": "Concierto"
+      },
+      "inizio": "2027-01-03",
+      "fine": "2027-01-03",
+      "luogo": "Teatro Comunale Città di Vicenza",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Concerto gospel al Teatro Comunale di Vicenza.",
+        "en": "Gospel concert at the Teatro Comunale di Vicenza.",
+        "fr": "Concert gospel au Teatro Comunale di Vicenza.",
+        "de": "Gospelkonzert im Teatro Comunale di Vicenza.",
+        "es": "Concierto gospel en el Teatro Comunale di Vicenza."
+      },
+      "link": "https://www.tcvi.it/it/eventi/stagione/gospel/gospel-in-vicenza-2027/"
+    },
+    {
+      "nome": "Cenerentola - Il Musical",
+      "tipo": {
+        "it": "Musical",
+        "en": "Musical",
+        "fr": "Comédie musicale",
+        "de": "Musical",
+        "es": "Musical"
+      },
+      "inizio": "2027-01-10",
+      "fine": "2027-01-10",
+      "luogo": "Teatro Comunale Città di Vicenza",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Musical per famiglie al Teatro Comunale di Vicenza.",
+        "en": "Family musical at the Teatro Comunale di Vicenza.",
+        "fr": "Comédie musicale pour les familles au Teatro Comunale di Vicenza.",
+        "de": "Familienmusical im Teatro Comunale di Vicenza.",
+        "es": "Musical para toda la familia en el Teatro Comunale di Vicenza."
+      },
+      "link": "https://www.tcvi.it/it/eventi/stagione/family-show/cenerentola-il-musical/"
+    },
+    {
+      "nome": "Vicenzaoro January 2027",
+      "tipo": {
+        "it": "Fiera",
+        "en": "Fair",
+        "fr": "Foire",
+        "de": "Messe",
+        "es": "Feria"
+      },
+      "inizio": "2027-01-15",
+      "fine": "2027-01-19",
+      "luogo": "Fiera di Vicenza",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Fiera internazionale dell'oreficeria e della gioielleria, con T.Gold dedicata alle tecnologie per la lavorazione dei metalli preziosi.",
+        "en": "International jewellery and goldsmith fair, with T.Gold dedicated to precious-metal processing technology.",
+        "fr": "Salon international de la joaillerie et de l'orfèvrerie, avec T.Gold consacré aux technologies de travail des métaux précieux.",
+        "de": "Internationale Schmuck- und Goldschmiedemesse mit T.Gold zu Technologien der Edelmetallverarbeitung.",
+        "es": "Feria internacional de joyería y orfebrería, con T.Gold dedicada a las tecnologías de trabajo de metales preciosos."
+      },
+      "link": "https://www.vicenzaoro.com/en/vicenzaoro"
     },
     {
       "nome": "Valeria Graci - Volevo essere io",
@@ -110,6 +155,28 @@
       }
     },
     {
+      "nome": "Beethoven, il genio",
+      "tipo": {
+        "it": "Concerto",
+        "en": "Concert",
+        "fr": "Concert",
+        "de": "Konzert",
+        "es": "Concierto"
+      },
+      "inizio": "2027-01-27",
+      "fine": "2027-01-27",
+      "luogo": "Teatro Comunale Città di Vicenza",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Concerto sinfonico della stagione del Teatro Comunale di Vicenza.",
+        "en": "Symphonic concert in the season of the Teatro Comunale di Vicenza.",
+        "fr": "Concert symphonique de la saison du Teatro Comunale di Vicenza.",
+        "de": "Sinfoniekonzert der Saison des Teatro Comunale di Vicenza.",
+        "es": "Concierto sinfónico de la temporada del Teatro Comunale di Vicenza."
+      },
+      "link": "https://www.tcvi.it/it/eventi/stagione/sinfonica/beethoven-il-genio/"
+    },
+    {
       "nome": "FRIDA Opera Musical",
       "tipo": {
         "it": "Musical",
@@ -128,7 +195,30 @@
         "fr": "Opéra-comédie consacré à Frida Kahlo, deux représentations.",
         "de": "Musical-Oper über Frida Kahlo, zwei Vorstellungen.",
         "es": "Ópera musical dedicada a Frida Kahlo, con dos funciones."
-      }
+      },
+      "link": "https://www.tcvi.it/it/eventi/stagione/musical/frida-opera-musical/"
+    },
+    {
+      "nome": "Madre Courage e i suoi figli",
+      "tipo": {
+        "it": "Teatro",
+        "en": "Theatre",
+        "fr": "Théâtre",
+        "de": "Theater",
+        "es": "Teatro"
+      },
+      "inizio": "2027-02-03",
+      "fine": "2027-02-04",
+      "luogo": "Teatro Comunale Città di Vicenza",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Spettacolo di prosa con Lunetta Savino al Teatro Comunale di Vicenza.",
+        "en": "Stage play with Lunetta Savino at the Teatro Comunale di Vicenza.",
+        "fr": "Pièce de théâtre avec Lunetta Savino au Teatro Comunale di Vicenza.",
+        "de": "Schauspiel mit Lunetta Savino im Teatro Comunale di Vicenza.",
+        "es": "Obra de teatro con Lunetta Savino en el Teatro Comunale di Vicenza."
+      },
+      "link": "https://www.tcvi.it/it/eventi/stagione/prosa/madre-courage-e-i-suoi-figli/"
     },
     {
       "nome": "Frozen - Elsa e il Castello di Ghiaccio",
@@ -172,6 +262,50 @@
         "de": "Theaterstück, zwei Vorstellungen am 21. Februar.",
         "es": "Espectáculo teatral, dos funciones el 21 de febrero."
       }
+    },
+    {
+      "nome": "Parsons Dance - Fearless",
+      "tipo": {
+        "it": "Balletto",
+        "en": "Ballet",
+        "fr": "Ballet",
+        "de": "Ballett",
+        "es": "Ballet"
+      },
+      "inizio": "2027-02-27",
+      "fine": "2027-02-28",
+      "luogo": "Teatro Comunale Città di Vicenza",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Spettacolo di danza della compagnia Parsons Dance al Teatro Comunale di Vicenza.",
+        "en": "Dance show by the Parsons Dance company at the Teatro Comunale di Vicenza.",
+        "fr": "Spectacle de danse de la compagnie Parsons Dance au Teatro Comunale di Vicenza.",
+        "de": "Tanzabend der Kompanie Parsons Dance im Teatro Comunale di Vicenza.",
+        "es": "Espectáculo de danza de la compañía Parsons Dance en el Teatro Comunale di Vicenza."
+      },
+      "link": "https://www.tcvi.it/it/eventi/stagione/danza/parsons-dance/"
+    },
+    {
+      "nome": "Sogno di una notte di mezza estate",
+      "tipo": {
+        "it": "Teatro",
+        "en": "Theatre",
+        "fr": "Théâtre",
+        "de": "Theater",
+        "es": "Teatro"
+      },
+      "inizio": "2027-03-03",
+      "fine": "2027-03-04",
+      "luogo": "Teatro Comunale Città di Vicenza",
+      "luogoId": null,
+      "descrizione": {
+        "it": "Spettacolo di prosa della stagione del Teatro Comunale di Vicenza.",
+        "en": "Stage play in the season of the Teatro Comunale di Vicenza.",
+        "fr": "Pièce de théâtre de la saison du Teatro Comunale di Vicenza.",
+        "de": "Schauspiel der Saison des Teatro Comunale di Vicenza.",
+        "es": "Obra de teatro de la temporada del Teatro Comunale di Vicenza."
+      },
+      "link": "https://www.tcvi.it/it/eventi/stagione/prosa/sogno-di-una-notte-di-mezza-estate/"
     },
     {
       "nome": "Pino e Gli Anticorpi",

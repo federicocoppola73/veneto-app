@@ -1,5 +1,5 @@
 {
- "versione": "845ab643a39a",
+ "versione": "1bd2c2907560",
  "file": [
   {
    "path": "assets/aguzza/aguzza-campanile-angelo.webp",
@@ -7414,8 +7414,8 @@
   {
    "path": "dati/eventi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/veneto-app/main/pacchetti/belluno/dati/eventi.json",
-   "sha256": "35c12ed5cc391d71e84b268250636148136abea174a47f57d38c92cac85d2d1d",
-   "byte": 14165
+   "sha256": "62b38f3f859df5296ca410f8e9d6a31e2d1dd90c1d44294b3c10a83603c4cfed",
+   "byte": 10469
   },
   {
    "path": "dati/immagini.json",
@@ -7518,6 +7518,12 @@
    "da": "5d7ab84eedd8",
    "data": "2026-11-20",
    "byte": 189311
+  },
+  {
+   "versione": "1bd2c2907560",
+   "da": "845ab643a39a",
+   "data": "2026-12-16",
+   "byte": 10469
   }
  ]
 }

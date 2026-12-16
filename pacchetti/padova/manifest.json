@@ -1,5 +1,5 @@
 {
- "versione": "980cb7532d3e",
+ "versione": "8413a20efd43",
  "file": [
   {
    "path": "assets/aguzza/caffe-pedrocchi-sala-verde.webp",
@@ -7504,8 +7504,8 @@
   {
    "path": "dati/eventi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/veneto-app/main/pacchetti/padova/dati/eventi.json",
-   "sha256": "510f7816e73bccc0c12bb1cecaaf70f8781a162fc317d0933bb92131185ff603",
-   "byte": 4796
+   "sha256": "a85e6ceb9479866a550e5b0ca20f065ceb563eba8f8b36ada2263046d57c3e1f",
+   "byte": 5379
   },
   {
    "path": "dati/immagini.json",
@@ -7662,6 +7662,13 @@
    "data": "2026-12-01",
    "eventi_nuovi": 1,
    "byte": 4796
+  },
+  {
+   "versione": "8413a20efd43",
+   "da": "980cb7532d3e",
+   "data": "2026-12-16",
+   "eventi_nuovi": 2,
+   "byte": 5379
   }
  ]
 }

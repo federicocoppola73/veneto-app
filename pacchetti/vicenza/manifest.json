@@ -1,5 +1,5 @@
 {
- "versione": "33552b358f44",
+ "versione": "def8aa216ff7",
  "file": [
   {
    "path": "assets/cibi/asparago-bianco-bassano.webp",
@@ -6016,8 +6016,8 @@
   {
    "path": "dati/eventi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/veneto-app/main/pacchetti/vicenza/dati/eventi.json",
-   "sha256": "b334b62cacc9e98b3069aa0ac0b5dbd5e2a5f664820135e5b72276b95531ba57",
-   "byte": 11635
+   "sha256": "b5be7a1a3d583d54e0b05d4e5343668c90ebad94baf9ebf5f65b82038e9a3b01",
+   "byte": 17085
   },
   {
    "path": "dati/immagini.json",
@@ -6167,6 +6167,13 @@
     "altro"
    ],
    "byte": 425987
+  },
+  {
+   "versione": "def8aa216ff7",
+   "da": "33552b358f44",
+   "data": "2026-12-16",
+   "eventi_nuovi": 8,
+   "byte": 17085
   }
  ]
 }

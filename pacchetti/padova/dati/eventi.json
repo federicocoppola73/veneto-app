@@ -2,48 +2,26 @@
   "_nota": "Eventi di Padova. Generato da strumenti/calendario.py a partire da eventi.xlsx (solo le righe con PUBBLICARE = S).",
   "eventi": [
     {
-      "nome": "Madame",
+      "nome": "Max Pechstein. Espressionismo dell'anima",
       "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
+        "it": "Mostra",
+        "en": "Exhibition",
+        "fr": "Exposition",
+        "de": "Ausstellung",
+        "es": "Exposición"
       },
-      "inizio": "2026-12-08",
-      "fine": "2026-12-08",
-      "luogo": "Gran Teatro Geox",
-      "luogoId": null,
+      "inizio": "2026-10-24",
+      "fine": "2027-03-14",
+      "luogo": "Palazzo Zabarella",
+      "luogoId": "palazzo-zabarella",
       "descrizione": {
-        "it": "Concerto di Madame al Gran Teatro Geox.",
-        "en": "Concert by Madame at the Gran Teatro Geox.",
-        "fr": "Concert de Madame au Gran Teatro Geox.",
-        "de": "Konzert von Madame im Gran Teatro Geox.",
-        "es": "Concierto de Madame en el Gran Teatro Geox."
+        "it": "Mostra dedicata a Max Pechstein, protagonista dell'espressionismo tedesco, a Palazzo Zabarella.",
+        "en": "Exhibition devoted to Max Pechstein, a leading figure of German Expressionism, at Palazzo Zabarella.",
+        "fr": "Exposition consacrée à Max Pechstein, figure majeure de l'expressionnisme allemand, au Palazzo Zabarella.",
+        "de": "Ausstellung über Max Pechstein, eine zentrale Figur des deutschen Expressionismus, im Palazzo Zabarella.",
+        "es": "Exposición dedicada a Max Pechstein, figura destacada del expresionismo alemán, en el Palazzo Zabarella."
       },
-      "link": "https://www.musicadalpalco.com/2026/10/06/gran-teatro-geox-padova-2026-27/"
-    },
-    {
-      "nome": "Arisa",
-      "tipo": {
-        "it": "Concerto",
-        "en": "Concert",
-        "fr": "Concert",
-        "de": "Konzert",
-        "es": "Concierto"
-      },
-      "inizio": "2026-12-14",
-      "fine": "2026-12-14",
-      "luogo": "Gran Teatro Geox",
-      "luogoId": null,
-      "descrizione": {
-        "it": "Concerto di Arisa al Gran Teatro Geox.",
-        "en": "Concert by Arisa at the Gran Teatro Geox.",
-        "fr": "Concert de Arisa au Gran Teatro Geox.",
-        "de": "Konzert von Arisa im Gran Teatro Geox.",
-        "es": "Concierto de Arisa en el Gran Teatro Geox."
-      },
-      "link": "https://songkick.com/concerts/43074599-arisa-at-gran-teatro-geox"
+      "link": "https://www.zabarella.it/archivio-mostre"
     },
     {
       "nome": "Natale a Padova – Bach: Oratorio di Natale",
@@ -89,6 +67,28 @@
       "link": "https://www.turismopadova.it/en/events/padua-opera-season-2/"
     },
     {
+      "nome": "Capodanno in Prato della Valle",
+      "tipo": {
+        "it": "Festa",
+        "en": "Celebration",
+        "fr": "Fête",
+        "de": "Fest",
+        "es": "Fiesta"
+      },
+      "inizio": "2026-12-31",
+      "fine": "2026-12-31",
+      "luogo": "Prato della Valle",
+      "luogoId": "prato-della-valle",
+      "descrizione": {
+        "it": "Festa di Capodanno in Prato della Valle, nell'ambito di Natale a Padova.",
+        "en": "New Year's Eve celebration in Prato della Valle, part of Christmas in Padua.",
+        "fr": "Fête du Nouvel An à Prato della Valle, dans le cadre de Noël à Padoue.",
+        "de": "Silvesterfeier im Prato della Valle im Rahmen von Weihnachten in Padua.",
+        "es": "Fiesta de Nochevieja en Prato della Valle, dentro de la Navidad en Padua."
+      },
+      "link": "https://www.turismopadova.it/en/events/christmas-in-padua-new-years-eve-in-prato-della-valle-2/"
+    },
+    {
       "nome": "Concerto di Capodanno",
       "tipo": {
         "it": "Concerto",
@@ -108,7 +108,7 @@
         "de": "Neujahrskonzert mit Arien und Walzern von Offenbach, Puccini, Strauss und Verdi, zum Abschluss der Opernsaison.",
         "es": "Concierto de Año Nuevo con arias y valses de Offenbach, Puccini, Strauss y Verdi, que cierra la temporada lírica."
       },
-      "link": "https://www.mentelocale.it/padova/135447-concerto-di-capodanno.htm"
+      "link": "https://www.turismopadova.it/en/events/christmas-in-padua-new-years-concert/"
     }
   ]
 }
